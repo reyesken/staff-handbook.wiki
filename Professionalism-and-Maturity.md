@@ -1,0 +1,3 @@
+# Professionalism and Maturity
+
+Here at Milk N' Cookies, we want to guarantee that all members have an experience much to their satisfaction. Since ranks Junior Corporate through Community Moderator are the main workforce within the group, we expect that every single staff member should be able to show professionalism and maturity; we reccomend using grammar at all times whilst on our server, as well as maintaining a professional attitude. This ensures that anyone who visits our server can see the overall good behavior and attitude to work. However, this does not mean you cannot have fun with your friends or co-workers. (This is isn't required but reccomend.)
