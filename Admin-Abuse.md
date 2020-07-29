@@ -1,0 +1,2 @@
+# **Admin Abuse**
+Admin abuse is something widely frowned upon when it comes to groups. The intentional misuse of commands for whatever reason is in no way tolerated and will result in moderative action against you and/or your rank; such action will vary depending on the severity of the admin abuse. Moreover, if you are subject to admin abuse or witness it occur, you should report it to an SHR as soon as possible in order to suppress the situation without causing an issue.
