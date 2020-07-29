@@ -1,1 +1,1 @@
-[🌀 Admin Abuse](https://github.com/reyesken/staff-handbook/wiki/Admin-Abuse)
+[🌀 **Admin Abuse**](https://github.com/reyesken/staff-handbook/wiki/Admin-Abuse)
