@@ -1,1 +1,0 @@
-[🔨 Professionalism and Maturity](https://github.com/reyesken/staff-handbook/wiki/Professionalism-and-Maturity)
