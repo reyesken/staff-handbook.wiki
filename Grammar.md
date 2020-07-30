@@ -1,0 +1,2 @@
+# Grammar
+Grammar is a rule a lot of other groups have; keeping good grammar shows other people/guests how professional the group is. Maintaining proper grammar is a simple way to help you in your everyday life as well as maintaining a sophisticated attitude to work as a whole; for example, sending an email to a colleague. Grammar includes using proper punctuation, such as periods at the ends of your sentences, properly capitalizing letters, refraining from slang such as “gonna,” etc. (This is not required, but reccomended.)
