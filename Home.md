@@ -4,7 +4,7 @@ This guide will go over everything you need to know in Milk N' Cookies as a staf
 
 Made by @littlebodybigheart#8599
 
-Important Links
+**Important Links**
 
 Group: :link: - 
 https://www.roblox.com/groups/6048046/ItsKenny#!/about
