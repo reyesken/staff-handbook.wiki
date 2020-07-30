@@ -4,4 +4,4 @@
 
 [🚩 **Grammar**](https://github.com/reyesken/staff-handbook/wiki/Grammar)
 
-[🛡 Gaining Rank Back After A Suspension/Demotion](https://github.com/reyesken/staff-handbook/wiki/Gaining-Rank-Back-After-A-Suspension-Demotion)
+[🛡 **Gaining Rank Back After A Suspension/Demotion**](https://github.com/reyesken/staff-handbook/wiki/Gaining-Rank-Back-After-A-Suspension-Demotion)
