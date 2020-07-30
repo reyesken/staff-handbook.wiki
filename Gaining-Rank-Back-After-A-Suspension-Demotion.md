@@ -3,4 +3,4 @@ We believe in maintaining a fair, and respectful environment. Often, when abuse 
 
 Credits will be on home for those who helped create this
 
-This will updated as needed to fit Summit. :timer_clock:
+This will updated as needed to fit Milk N' Cookies. :timer_clock:
